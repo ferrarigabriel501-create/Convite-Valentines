@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Convite Especial</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="phone start-theme" id="phone">
+        <div class="notch"></div>
+
+        <!-- Tela inicial -->
+        <div class="card start-card" id="choiceCard">
+            <div class="emoji">💌</div>
+
+            <h1>Quem está recebendo isso?</h1>
+
+            <p>
+                Escolha com cuidado. O destino desse convite depende da sua resposta.
+            </p>
+
+            <div class="buttons">
+                <button onclick="selectPerson('dudu')">Dudu</button>
+                <button onclick="selectPerson('dede')">Dedé</button>
+            </div>
+
+            <div class="small-note">
+                Um convite especial está prestes a começar.
+            </div>
+        </div>
+
+        <!-- Tela principal -->
+        <div class="card hidden" id="mainCard"></div>
+
+        <!-- Tela de data e horário -->
+        <div class="card hidden" id="dateCard">
+            <h1 id="dateTitle">Escolha a data</h1>
+
+            <p id="dateText">
+                Agora só falta escolher quando vai acontecer.
+            </p>
+
+            <input type="date" id="dateInput" />
+            <input type="time" id="timeInput" />
+
+            <button onclick="confirmDate()">Continuar</button>
+        </div>
+
+        <!-- Tela de comida -->
+        <div class="card hidden" id="foodCard">
+            <div class="emoji">🍽️</div>
+
+            <h1>O que você está afim de comer?</h1>
+
+            <p>
+                Escolha a comida perfeita para esse date.
+            </p>
+
+            <div class="option-grid" id="foodOptions"></div>
+        </div>
+
+        <!-- Tela de vibe -->
+        <div class="card hidden" id="vibeCard">
+            <div class="emoji">✨</div>
+
+            <h1>Qual vai ser a vibe?</h1>
+
+            <p>
+                Agora escolha o clima perfeito para o nosso date.
+            </p>
+
+            <div class="option-grid" id="vibeOptions"></div>
+        </div>
+
+        <!-- Tela final -->
+        <div class="card hidden" id="finalCard">
+            <div class="emoji" id="finalEmoji">💖</div>
+
+            <h1 id="finalTitle">Date confirmado!</h1>
+
+            <div class="summary-box" id="finalText"></div>
+
+            <button onclick="restartSite()">Voltar ao início</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
